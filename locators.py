@@ -26,6 +26,9 @@ class Main_Locators:
     TAB_BUNS = (By.XPATH, '//div[contains(@class, "tab_tab_type_current")][.//span[normalize-space()="Булки"]]') #исправленное
     TAB_SAUCES = (By.XPATH, '//div[contains(@class,"tab_tab__")][.//span[normalize-space()="Соусы"]]')
     TAB_FILLINGS = (By.XPATH, '//div[contains(@class,"tab_tab__")][.//span[normalize-space()="Начинки"]]')
+    SECTION_HEADING_BUNS = (By.XPATH, '//h2[normalize-space()="Булки"]')
+    SECTION_HEADING_SAUCES = (By.XPATH, '//h2[normalize-space()="Соусы"]')
+    SECTION_HEADING_FILLINGS = (By.XPATH, '//h2[normalize-space()="Начинки"]')
 
 
 class Password_Recovery_Locators:
